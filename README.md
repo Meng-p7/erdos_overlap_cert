@@ -1,5 +1,9 @@
 # Erdős minimum-overlap certificate
 
+<p align="center">
+  <a href="paper.pdf"><strong>📄 Read the paper (PDF)</strong></a>
+</p>
+
 Certified lower bound:
 
 ```text
