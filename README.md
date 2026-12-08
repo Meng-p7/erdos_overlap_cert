@@ -1,6 +1,10 @@
 # Erdős minimum-overlap certificate
 
 <p align="center">
+  <img src="paper_preview.png" alt="Paper title and abstract" width="900">
+</p>
+
+<p align="center">
   <a href="paper.pdf"><strong>📄 Read the paper (PDF)</strong></a>
 </p>
 

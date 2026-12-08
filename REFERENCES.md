@@ -9,8 +9,7 @@
 
 - Cristian Budala, *Explicit bounds for Erdős's minimum-overlap problem*.
 - Repository: https://github.com/CristianBudala/erdos-36-bounds
-- Local reference clone: `../references/erdos-36-bounds`
-- Adapted data: `verification/verify_erdos36_l60.py`, `DATA` block only.
+- Adapted data are included in `certificates/l60_baseline.dat`; temporary upstream clones are not vendored.
 - The trusted kernel independently recomputes the exact rational baseline `389715084421/1024033344512`.
 - Original verification code is MIT licensed; paper/data are CC BY 4.0. See `LICENSES/`.
 
@@ -18,14 +17,12 @@
 
 - Jan Kristian Haugland (2016), 51-step construction, as distributed in:
   https://github.com/togethercomputer/erdos-minimum-overlap
-- Local reference clone: `../references/togethercomputer-erdos-minimum-overlap`
 - Fixture preserves the published finite decimal literals exactly; exact mass is `51/2`.
 
 ## Mathematical framework
 
 - Ethan P. White, *A new bound for Erdős' minimum overlap problem*, Acta Arithmetica 208 (2023), 235–255.
 - arXiv: https://arxiv.org/abs/2201.05704
-- Local reference text: `../references/white_2022.txt`
 
 ## Later public lower-bound artifact located during G0
 
