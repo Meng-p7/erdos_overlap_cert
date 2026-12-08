@@ -1,0 +1,20 @@
+{
+  "source": "J. P. Samar, erdos36-lower-bound-lean4, commit 6cd32947f50778308988f564845b4fe4eabb715a",
+  "published_target": "0.38063623",
+  "structure": "16 Pure-h dual SDP leaves; PSD blocks independent of target; scalar endpoint checker contains targetNum/targetDen",
+  "binding_leaf": 0,
+  "binding_interval": [
+    "0",
+    "3/8000"
+  ],
+  "binding_endpoint": "lo",
+  "scalar_ceiling_exact": "465015651805133/1221679585410000",
+  "scalar_ceiling_decimal": "0.38063634471641933",
+  "slack_above_published": "1.1471641932091896e-07",
+  "improvement_strategy": "raise only the global target constant; keep every PSD matrix and cut certificate unchanged",
+  "selected_target": "12555418894499731/32985348806070000",
+  "selected_margin_above_published": "2.4168986525687256e-09",
+  "selected_margin_below_scalar_ceiling": "0 (equality allowed by exact checker)",
+  "risk": "binding at exact scalar ceiling; Lean kernel decide must accept equality",
+  "selected_target_decimal": "0.38063623241689865"
+}

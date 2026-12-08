@@ -1,0 +1,4 @@
+'minOverlap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.erdos_36_lower_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.erdos_36.variants.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.erdos_36_lower_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

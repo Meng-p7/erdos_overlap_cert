@@ -1,0 +1,17 @@
+{
+  "certificate_id": "samar-pureh-target-038063634",
+  "format": "lean4-pureh-dual-sdp-v1",
+  "exact_lower": "12555418894499731/32985348806070000",
+  "decimal_lower": "0.38063623241689865",
+  "previous_public_lower": "0.38063623",
+  "strict_improvement": "2.4168986525687256e-09",
+  "scalar_ceiling_exact": "12555418894499731/32985348806070000",
+  "scalar_ceiling_decimal": "0.38063623241689865",
+  "binding_leaf": 0,
+  "binding_endpoint": "lo",
+  "method": "raise global target only; all 16 PSD/cut certificates unchanged",
+  "lean_project": "samar_lean",
+  "scalar_verifier": "tools/verify_samar_scalar.py",
+  "scalar_verifier_sha256": "730bcb611b2b9bc2109df96246753aee3c9688dd6a877d4fc040a4940c531d89",
+  "status": "PENDING_LEAN_BUILD"
+}

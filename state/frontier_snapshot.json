@@ -6,6 +6,12 @@
   },
   "audited_public_artifacts": [
     {
+      "value": "0.38063623",
+      "kind": "Samar public Lean-certified lower bound",
+      "url": "https://github.com/jsamar/erdos36-lower-bound-lean4",
+      "audit_status": "reproduced-and-improved"
+    },
+    {
       "value": "0.38056874466985013",
       "kind": "exact baseline reproduced by this project",
       "url": "https://github.com/CristianBudala/erdos-36-bounds",
@@ -19,5 +25,6 @@
       "audit_status": "located-not-reproduced-in-G0"
     }
   ],
-  "novelty_rule": "no public-frontier claim unless the certified value exceeds every audited public artifact"
+  "novelty_rule": "no public-frontier claim unless the certified value exceeds every audited public artifact",
+  "project_certified": "0.38063623241689865"
 }

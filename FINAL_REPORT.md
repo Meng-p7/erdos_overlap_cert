@@ -3,56 +3,48 @@
 ## Certified result
 
 ```text
-exact lower = 761181181237621125484519130009907756442641 /
-              2000018130626000000000000000000000000000000
-decimal     = 0.38058714047725833...
-target      = 0.38058706508965855
-margin      = 7.538759981142583e-08
+exact lower = 12555418894499731 / 32985348806070000
+decimal     = 0.38063623241689865...
+previous    = 0.38063623
+improvement = 797222450839 / 329853488060700000000
+            = 2.4168986525687256e-09
 verdict     = PASS
 ```
 
-The result is a strict lower-bound improvement relative to the specified frontier snapshot. It does not determine the minimum-overlap constant.
+This is a strict lower-bound improvement over Samar's 7 December 2026 public result. It does not determine the minimum-overlap constant.
 
-## Main artifacts
+## Method
 
-- `final_certificate.json`: exact bound, 80 vertex ratios, 20 rectangles, 56 elementary boxes, analytic enclosures, hashes, and scope note.
-- `certificates/best_l60.dat`: authoritative rational coefficient data.
-- `tools/verify_l60_candidate.py`: independent exact rational/fixed-point interval replay checker.
-- `verification/final_pass.log`: final analytic replay transcript.
-- `verification/final_validation.json`: machine-readable verdict and error budget.
-- `verification/reproduction.log`: one-command reproduction transcript.
-- `lean_proof/`: Lean 4 project; `lake build` passes with zero `sorry` and zero warnings.
-- `paper.pdf`: compiled four-page English manuscript (`paper.tex` retained as source).
-- `failure_ledger.jsonl`: 21 refuted, saturated, blocked, or at-risk records.
-- `overnight_runner.py`, `state/bnb_state.pkl`, `run_log.jsonl`: persistent search infrastructure and 12-round history.
+Samar's certificate covers \(H\in[0,1/2]\) with 16 Pure-\(h\) dual SDP leaves. The PSD blocks and cut data are independent of the target constant. An exact integer audit of the scalar endpoint checker found that Leaf 0, interval \(H\in[0,3/8000]\), lower endpoint, admits the rational ceiling above. We changed only `targetNum` and `targetDen`; every PSD matrix and cut orbit is unchanged.
 
-## Error account
+An initial target `0.38063634` was rejected by Lean. The cause was a missing factor of two in the first Python audit of `computeTrWCNum`. After correction, the exact scalar ceiling was `0.38063623241689865...`, and the final target equals that ceiling. The failed attempt is recorded in `failure_ledger.jsonl`.
 
-- Fixed-point interval scale: `10^60`.
-- Trigonometric enclosure: Taylor through degree 33 with degree-34/35 remainder after dyadic range reduction.
-- Positive-part integrals: separate lower and upper enclosures.
-- Remainder integral `Q`: explicit second-derivative majorant and chord bounds.
-- Outward rounding: 9 or 12 decimal places before vertex ratios.
-- Solver tolerance: excluded from the trusted path; the exact checker recomputes every premise.
-- Discretization of `f`: none; all inequalities are valid for every measurable admissible `f`.
-- High-frequency tail: none; the certificate uses a finite list of valid inequalities, not a truncated expansion.
+## Verification
 
-## Lean scope
+- `tools/verify_samar_scalar.py`: independent exact-integer scalar check; `SCALAR_LAYER_PASS True`.
+- `samar_lean/`: strengthened Lean 4.36/Mathlib project.
+- `lake --wfail build Erdos36LowerBound Solution`: successful.
+- Axiom audit: only `propext`, `Classical.choice`, `Quot.sound`.
+- Zero `sorry`, zero `native_decide`.
+- `reproduce_samar.py`: `SAMAR_REPRODUCTION_PASS True`.
 
-Lean formalizes the continuous overlap definition and nonnegativity, the finite positive-part dual principle, all 80 exact rational vertex inequalities, and the 20-rectangle/56-box cover. The transcendental interval enclosures are generated and replayed by Python; they are not re-proved inside Lean. This scope is stated in `paper.tex` and `README.md`.
+Logs:
 
-## Documented deviations
+- `verification/samar_scalar_target_exact_ceiling.log`
+- `verification/lean_build_samar.log`
+- `verification/samar_axiom_audit.log`
+- `verification/samar_reproduction.log`
 
-1. The final analytic replay checker is 551 source lines including data, not the 107-line G0 kernel. The G0 kernel still independently qualifies the framework and reproduces the public baseline, but it does not alone check the final capacity/correction layers.
-2. `paper.pdf` was not compiled because no TeX engine is installed. `paper.tex` is complete and structurally checked.
-3. The 12-round overnight search did not improve beyond the first constrained row-9 optimization. The best exact result is retained; no numerical exaggeration is made.
-4. The 2026-12-08 frontier audit records the latest public upper bound as `0.380855629031502489` (Feng2026b, independently replayed by pinfloyd). The certified lower bound does not close that gap.
+## Paper and repository
 
-## Reproduction
+- `paper.pdf`: compiled two-page paper.
+- `paper.tex`: source retained for editing.
+- `paper_preview.png`: title/abstract preview used on the README homepage.
+- `README.md`: concise result and reproduction guide.
+- `final_certificate.json`: final machine-readable certificate.
+- `samar_leaves.json`: all 16 exact leaf intervals and scalar ceilings.
+- `verification/samar_target_changes.txt`: exact target-only changes relative to Samar's source.
 
-```bash
-python reproduce.py
-cd lean_proof && lake build
-```
+## Latest public upper bound
 
-Expected final line: `REPRODUCTION_PASS True`.
+The 2026-12-08 audit records the best public upper bound as `0.380855629031502489`, independently replayed by pinfloyd. The new lower bound does not close that gap.

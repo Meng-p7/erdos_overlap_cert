@@ -1,0 +1,9 @@
+/.lake/
+/build/
+*.olean
+*.ilean
+*.c
+*.o
+*.setup.json
+.DS_Store
+Thumbs.db

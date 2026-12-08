@@ -30,3 +30,9 @@
 - https://github.com/ruturajr-raval/erdos-minimum-overlap-lower-bound states `c_E > 0.38055925`.
 - https://github.com/CristianBudala/erdos-36-bounds states a stronger later bound `0.38058706508965855`.
 - These are provenance/novelty audits, not inputs trusted by the G0 kernel.
+
+## Samar Pure-h SDP certificate
+
+- J. P. Samar, *Erdős Problem #36 — Formally Verified Lower Bound 0.38063623*, Lean 4 repository, commit `6cd32947f50778308988f564845b4fe4eabb715a`.
+- https://github.com/jsamar/erdos36-lower-bound-lean4
+- The strengthened `samar_lean/` tree changes only the global target numerator/denominator and theorem statements; all PSD and cut data are unchanged.

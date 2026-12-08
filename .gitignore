@@ -1,5 +1,6 @@
 # Lean build artifacts
 lean_proof/.lake/
+samar_lean/.lake/
 
 # Python caches
 __pycache__/

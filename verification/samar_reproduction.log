@@ -1,0 +1,56 @@
+== scalar ==
+TARGET 12555418894499731/32985348806070000
+GLOBAL_SCALAR_CEILING 12555418894499731/32985348806070000
+BINDING_LEAF 0
+SCALAR_LAYER_PASS True
+
+
+returncode 0
+seconds 1.257
+
+== lean ==
+ℹ [5810/6185] Replayed Erdos36LowerBound.PureHSoundness
+info: Erdos36LowerBound/PureHSoundness.lean:3617:23: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Build completed successfully (6185 jobs).
+
+warning: LeanSearchClient: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\LeanSearchClient
+warning: proofwidgets: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\proofwidgets
+warning: Qq: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\Qq
+warning: batteries: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\batteries
+warning: Cli: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\Cli
+
+returncode 0
+seconds 6.471
+
+== axioms ==
+'minOverlap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.erdos_36_lower_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.erdos_36.variants.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos36.erdos_36_lower_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+warning: LeanSearchClient: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\LeanSearchClient
+warning: proofwidgets: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\proofwidgets
+warning: Qq: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\Qq
+warning: batteries: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\batteries
+warning: Cli: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\Cli
+
+returncode 0
+
+CERTIFIED_LOWER 12555418894499731/32985348806070000
+SAMAR_REPRODUCTION_PASS True
+total_seconds 26.192

@@ -1,0 +1,32 @@
+{
+  "certificate_id": "samar-pureh-exact-scalar-ceiling",
+  "format": "lean4-pureh-dual-sdp-v1",
+  "exact_lower": "12555418894499731/32985348806070000",
+  "decimal_lower": "0.38063623241689865",
+  "previous_public_lower": "0.38063623",
+  "improvement_exact": "797222450839/329853488060700000000",
+  "improvement_decimal": "2.4168986525687256e-09",
+  "binding_leaf": 0,
+  "binding_endpoint": "lo",
+  "binding_interval": [
+    "0",
+    "3/8000"
+  ],
+  "scalar_ceiling_exact": "12555418894499731/32985348806070000",
+  "method": "raise targetNum/targetDen only; all PSD and cut data unchanged",
+  "lean_project": "samar_lean",
+  "lean_command": "lake build Erdos36LowerBound Solution",
+  "scalar_verifier": "tools/verify_samar_scalar.py",
+  "scalar_verifier_sha256": "b12f4611fe7b179bdbf8f96fa89b139d8a98abcea88fc6d60fca28f20ad13e26",
+  "source_manifest": "verification/samar_source_hashes.sha256",
+  "status": "PASS",
+  "lean_build_log": "verification/lean_build_samar.log",
+  "lean_axiom_audit": "verification/samar_axiom_audit.log",
+  "reproduction_log": "verification/samar_reproduction.log",
+  "leaves_file": "samar_leaves.json",
+  "source_file_count": 240,
+  "source_manifest_sha256": "3e0f12a922fe3f853526ac4c3d8ab3bc7698e7384cbbe6478694f2d0a684b20a",
+  "zero_sorry": true,
+  "zero_native_decide": true,
+  "standard_axioms_only": true
+}

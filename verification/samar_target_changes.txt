@@ -1,0 +1,6 @@
+Changed target constants only:
+- targetNum: 38063623 -> 12555418894499731
+- targetDen: 100000000 -> 32985348806070000
+- all theorem statements and documentation updated consistently
+- no PSD matrix, cut orbit, or leaf data modified
+- LeafBridge warning cleanup only

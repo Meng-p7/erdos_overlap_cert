@@ -1,22 +1,18 @@
 {
-  "plan_id": "plan-5",
+  "plan_id": "plan-18",
   "current_phase": "complete",
   "status": "passed",
-  "target": "0.38058706508965855",
-  "best_exact": "761181181237621125484519130009907756442641/2000018130626000000000000000000000000000000",
-  "best_decimal": "0.38058714047725833",
-  "strict_margin": "7.538759981142583e-08",
+  "target": "0.38063623",
+  "best_exact": "12555418894499731/32985348806070000",
+  "best_decimal": "0.38063623241689865",
+  "strict_margin": "2.4168986525687256e-09",
   "final_certificate": "final_certificate.json",
-  "final_replay": "verification/final_pass.log",
-  "lean_build": "verification/lean_build.log",
-  "paper": "paper.tex",
+  "scalar_verifier": "tools/verify_samar_scalar.py",
+  "lean_project": "samar_lean",
+  "lean_build": "verification/lean_build_samar.log",
+  "axiom_audit": "verification/samar_axiom_audit.log",
+  "paper": "paper.pdf",
   "paper_pdf_compiled": true,
-  "overnight_iterations": 12,
-  "further_improvement": false,
-  "novel": true,
-  "deviations": [
-    "final analytic replay exceeds 107-line G0 kernel",
-    "Lean checks rational layer; analytic enclosures replayed in Python"
-  ],
-  "latest_public_upper_bound": "0.380855629031502489"
+  "latest_public_upper_bound": "0.380855629031502489",
+  "novel": true
 }

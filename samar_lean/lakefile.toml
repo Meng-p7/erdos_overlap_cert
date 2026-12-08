@@ -1,0 +1,23 @@
+name = "Erdos36LowerBound"
+version = "0.1.0"
+defaultTargets = ["Erdos36LowerBound", "Challenge", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+path = "../../erdos_straus_lean/.lake/packages/mathlib"
+
+[[lean_lib]]
+name = "Erdos36LowerBound"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

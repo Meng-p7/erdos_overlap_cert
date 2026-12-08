@@ -1,20 +1,13 @@
 # Erdős minimum-overlap certificate
 
-<p align="center">
-  <img src="paper_preview.png" alt="Paper title and abstract" width="900">
-</p>
-
-<p align="center">
-  <a href="paper.pdf"><strong>📄 Read the paper (PDF)</strong></a>
-</p>
-
 Certified lower bound:
 
 ```text
-C >= 0.38058714047725833...
+C >= 12555418894499731 / 32985348806070000
+   = 0.38063623241689865...
 ```
 
-Strict improvement over `0.38058706508965855`: `7.53875998114e-8`.
+Previous public bound: `0.38063623`. Strict improvement: `2.41689865257e-9`.
 
 Latest public upper bound located in the 2026-12-08 audit:
 
@@ -22,25 +15,29 @@ Latest public upper bound located in the 2026-12-08 audit:
 C <= 0.380855629031502489
 ```
 
-Source: [Optimization Constants table](https://teorth.github.io/optimizationproblems/constants/1b.html), independently replayed by [pinfloyd](https://github.com/pinfloyd/erdos-1b-replay).
+## Paper
+
+<p align="center">
+  <img src="paper_preview.png" alt="Paper title and abstract" width="900">
+</p>
+
+**[Read the paper (PDF)](paper.pdf)**
+
+## Verify
+
+```bash
+python tools/verify_samar_scalar.py
+cd samar_lean && lake build Erdos36LowerBound Solution
+```
+
+The Python checker reproduces the exact scalar ceiling. The Lean project rechecks all 16 Pure-\(h\) SDP leaves and the strengthened theorem with zero `sorry` and zero `native_decide`.
 
 ## Files
 
-- `paper.pdf` — compiled paper.
-- `final_certificate.json` — exact rational certificate and cover data.
-- `certificates/best_l60.dat` — coefficient data.
-- `tools/verify_l60_candidate.py` — independent exact interval replay.
-- `lean_proof/` — Lean 4 rational certificate layer; `lake build` passes with zero warnings and zero `sorry`.
-- `verification/final_pass.log` — final replay transcript.
-- `failure_ledger.jsonl` — negative and saturated directions.
+- `samar_certificate.json` — exact target, binding leaf, and verification commands.
+- `samar_lean/` — strengthened Lean 4 proof.
+- `tools/verify_samar_scalar.py` — independent exact-integer scalar checker.
+- `verification/samar_scalar_target_exact_ceiling.log` — scalar PASS log.
+- `failure_ledger.jsonl` — rejected targets and negative results.
 
-## Reproduce
-
-```bash
-python reproduce.py
-cd lean_proof && lake build
-```
-
-Expected: `REPRODUCTION_PASS True`.
-
-The Lean development checks the rational certificate layer and finite dual/cover algebra; the Python checker regenerates the analytic interval enclosures. The exact constant remains open.
+The exact constant remains open.

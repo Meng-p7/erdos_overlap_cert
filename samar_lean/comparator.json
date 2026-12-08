@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "minOverlap_lower_bound",
+    "Erdos36.erdos_36_lower_liminf",
+    "Erdos36.erdos_36.variants.lower",
+    "Erdos36.erdos_36_lower_exists"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

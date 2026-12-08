@@ -1,0 +1,19 @@
+warning: LeanSearchClient: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\LeanSearchClient
+warning: proofwidgets: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\proofwidgets
+warning: Qq: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\Qq
+warning: batteries: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\batteries
+warning: Cli: repository has local changes:
+  C:\Users\rain\Desktop\erdos_overlap_cert\samar_lean\.lake/packages\Cli
+ℹ [5851/6185] Replayed Erdos36LowerBound.PureHSoundness
+info: Erdos36LowerBound/PureHSoundness.lean:3617:23: Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [6178/6185] Built Erdos36LowerBound.LeafBridge (362s)
+Build completed successfully (6185 jobs).
