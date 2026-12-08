@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Candidate",
+  "type": "object",
+  "required": ["id", "parent_id", "method", "parameters", "certificate_path", "claimed_lower", "error_budget", "provenance"],
+  "properties": {
+    "id": {"type": "string"},
+    "parent_id": {"type": ["string", "null"]},
+    "method": {"type": "string"},
+    "parameters": {"type": "object"},
+    "certificate_path": {"type": "string"},
+    "claimed_lower": {"type": "string"},
+    "error_budget": {"type": "object"},
+    "provenance": {"type": "object"}
+  },
+  "additionalProperties": false
+}

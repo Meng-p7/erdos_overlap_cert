@@ -1,0 +1,32 @@
+Optimization terminated successfully    (Exit mode 0)
+            Current function value: -0.3805871815746166
+            Iterations: 59
+            Function evaluations: 5193
+            Gradient evaluations: 59
+{
+  "success": true,
+  "message": "Optimization terminated successfully",
+  "surrogate_lower": 0.3805881782176876,
+  "zd": 0.0005555523321468297,
+  "left": [
+    0.3805881783269638,
+    0.38058818075288103,
+    0.3805881782176876,
+    0.38058818064360483
+  ],
+  "middle": [
+    0.3805886703943773,
+    0.3805886728202982,
+    0.38061893495678245,
+    0.38061893738270336
+  ],
+  "metrics": [
+    1.000026847984276,
+    0.38488509169137736,
+    0.0022709112767560695,
+    0.008647394538925114,
+    0.00904052278345839,
+    1.0208126000000003e-05
+  ],
+  "elapsed_s": 18.188100337982178
+}

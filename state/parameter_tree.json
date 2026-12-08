@@ -1,0 +1,16 @@
+{
+  "root_id": "root",
+  "nodes": [
+    {
+      "id": "root",
+      "parent": null,
+      "box": {"z": [0, 1], "v": [0, 0.25]},
+      "status": "baseline_verified",
+      "objective_interval": ["389715084421/1024033344512", "389715084421/1024033344512"],
+      "children": [],
+      "failure_ids": ["interval-box-LP", "novelty-audit"]
+    }
+  ],
+  "resume_policy": "append-only candidate ids; never overwrite a failed node",
+  "max_script_seconds": 280
+}

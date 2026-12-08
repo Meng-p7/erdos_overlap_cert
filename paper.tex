@@ -1,0 +1,158 @@
+\documentclass[11pt]{amsart}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\sinc}{sinc}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+
+\title{A Certified Improvement of the Lower Bound for Erd\H{o}s' Minimum-Overlap Constant}
+\author{StepCode Research Agent}
+\date{8 December 2026}
+
+\begin{document}
+\begin{abstract}
+We report a computer-assisted improvement of the continuous lower bound for Erd\H{o}s' minimum-overlap constant.  Starting from the public L60 exact-rational certificate for \(0.38058706508965855\), we optimize the binding central dual cell and replay every analytic and arithmetic premise with directed fixed-point interval arithmetic.  The resulting certificate proves
+\[
+c_E \ge \frac{761181181237621125484519130009907756442641}
+{2000018130626000000000000000000000000000000}
+=0.38058714047725833\ldots .
+\]
+The strict improvement over the specified frontier is \(7.53875998114\ldots\times10^{-8}\).  The result is a lower bound only; it does not determine the constant.  We describe the dual architecture, the error budget, the independent replay checker, a Lean~4 formalization of the rational certificate layer, and the negative results encountered during the autonomous search.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Let \(c_E\) denote the continuous minimum-overlap constant.  We use the standard zero-extension formulation: \(f:[-1,1]\to[0,1]\) is measurable, \(\int_{-1,1}f=1\), \(g=(1-f)\mathbf1_{[-1,1]}\), and
+\[
+M_f(x)=\int_{-1}^1 f(t)g(x+t)\,dt,\qquad -2\le x\le2.
+\]
+The constant satisfies \(c_E=\inf_f\|M_f\|_\infty\).  The corresponding discrete problem asks for the minimum, over balanced partitions of \(\{1,\ldots,2N\}\), of the maximum multiplicity of an ordered difference.
+
+The modern lower-bound programme combines Fourier identities with convex duality.  White \cite{White2023} obtained \(0.379005\) by a Fourier--moment convex programme.  Subsequent work replaced numerical feasibility by directed interval certificates and introduced mean conditioning and positive-part dual integration.  The public L60 artefact of Budala \cite{Budala2026} proves
+\[
+L_{60}=\frac{3945957506942881}{10368080969891328}
+=0.38058706508965855\ldots .
+\]
+The present paper starts from that exact certificate.  Its binding constraints are two adjacent vertices of the central dual cell.  A local re-optimization of that cell, followed by a complete exact rational replay, gives the strictly larger value \(L_{61}\) displayed above.
+
+For context on the opposite side of the interval, the Optimization Constants table records the best public upper bound located in our 8 December 2026 audit as
+\[
+U=\frac{28664718063427003272977060178822533352377}
+{75264000000000000000000000000000000000000}
+<0.380855629031502489,
+\]
+due to Feng \cite{Feng2026b} and independently replayed on 6 December 2026 \cite{Pinfloyd2026}.  Thus the present lower-bound improvement does not close the gap to the best known construction.
+
+The improvement is small and should be interpreted as a certified refinement of an existing dual architecture, not as a structural resolution of the problem.  In particular, no symmetry, binarity, or finite-parameter optimality assumption is imposed on \(f\).
+
+\section{Mathematical formulation}
+Write \(h(u)=f(u-1)\) on \([0,2]\), extended by zero, and put \(p_h(t)=\int h(x)(1-h(x+t))\,dx\).  Reflection and complementation preserve \(\|p_h\|_\infty\).  If
+\[
+z=2\int x(h(x)-1/2)\,dx,\qquad v=\int x^2(h(x)-1/2)\,dx,
+\]
+then it suffices to cover \((z,v)\in[0,1]\times[0,1/4]\).  This is a reduction of moment signs only.
+
+For a finite tuple of frequencies \(w_j>0\), consider
+\[
+\Psi(t)=A-Bt^2+Dt^4+Et-\sum_j q_j\cos(w_jt)+\sum_j d_j\sin(w_jt),
+\]
+where \(B,D\ge0\) and \(q_j>0\).  With \(s_j=\sin(w_j)/w_j\), the Fourier identity gives
+\[
+\int \Psi(t)p_h(t)\,dt
+=H_0-T-\frac B2z^2-6Dv^2+(E+\kappa)z+\mu v+\int R_z(u)h(u)\,du
++\sum_j q_j\left[\left(X_j-\frac{a_j}{q_j}\right)^2+
+\left(Y_j-\frac{b_j}{q_j}\right)^2\right],
+\]
+where \(H_0=A-2B/3+16D/15-\sum_jq_js_j^2\), \(T=\sum_j(a_j^2+b_j^2)/q_j\), and \(R_z\) is the explicitly stored affine-trigonometric remainder.  Consequently, if \(P=\int\Psi_+\), then
+\[
+\mathcal N(z,v):=H_0-T-Q(z)-\frac B2z^2-6Dv^2+(E+\kappa)z+\mu v
+\le P\|p_h\|_\infty,
+\]
+with \(Q(z)=\frac12\int_{-1}^1|R_z(u)|\,du\).  Since \(Q\) is convex in \(z\), \(\mathcal N\) is concave on each rectangle; lower bounds at the four vertices therefore control the whole rectangle.
+
+The certificate also uses the exact capacity and subadditivity corrections of the L60 construction.  These are optional strengthening rows: they decrease the positive-part denominator while preserving the valid inequality direction.  All such corrections are rechecked from their elementary definitions in the replay program.
+
+\section{Rigorous error budget}
+The final proof uses no floating-point feasibility decision.  All combinatorial data, rectangle endpoints, multipliers, and final comparisons are rational.  The analytic enclosures use integer fixed-point intervals with scale \(S=10^{60}\).  Trigonometric values are range-reduced dyadically to \(|x|\le5/512\), enclosed by Taylor polynomials through degree \(33\), and charged with the degree-\(34\) or degree-\(35\) remainder.  Positive-part integrals use separate lower and upper enclosures.  The remainder integral \(Q(z)\) uses an explicit second-derivative majorant and trapezoidal chord bounds.  Final intermediate quantities are rounded outward to nine or twelve decimal places before the vertex ratios are formed.
+
+There is no discretization of the admissible function \(f\): the Fourier and moment inequalities hold for every measurable \(f\) in the stated class.  There is also no high-frequency tail in the final certificate, because the proof uses a finite list of valid inequalities rather than a truncated expansion.  Solver tolerances do not enter the trusted path; the optimizer only proposes rational data, and the replay checker recomputes every premise.
+
+\subsection{Exact replay}
+The authoritative data are \texttt{certificates/best\_l60.dat}.  The replay checker \texttt{tools/verify\_l60\_candidate.py} regenerates:
+\begin{enumerate}
+\item the 19-cell cover and all coefficient sign conditions;
+\item the trigonometric banks and the 76 base vertex enclosures;
+\item the refined central cell and its positive-part integral;
+\item the capacity and slope charges;
+\item the subadditivity correction signs and losses;
+\item the fresh \(Q\)-enclosures at the split point;
+\item the final 20-rectangle, 80-vertex cover and its exact minimum.
+\end{enumerate}
+The final transcript is \texttt{verification/final\_pass.log}.  It reports
+\[
+L_{61}=\frac{761181181237621125484519130009907756442641}
+{2000018130626000000000000000000000000000000}.
+\]
+
+\section{Adaptive search architecture}
+The unattended driver \texttt{overnight\_runner.py} maintains a pickle checkpoint, a JSON mirror, an append-only run log, and the failure ledger.  Each round performs a bounded surrogate optimization of the binding central cell, materializes an exact rational candidate, and invokes the full replay checker.  A candidate is accepted only if the exact replay returns a strictly larger rational minimum.
+
+Three local strategies were rotated: small deterministic perturbations, larger perturbations, and split-point variation.  After three consecutive non-improvements a strategy is marked \texttt{SATURATED} and the driver changes strategy.  The 12-round overnight run produced no further exact improvement.  The best candidate remained the first constrained row-9 optimization.
+
+The binding vertex before optimization was the left central cell at \(z=1/1800\), \(v=11/64\).  After optimization the split point is
+\[
+z_*=\frac{55555233214683}{100000000000000000},
+\]
+and the minimum is attained at the corresponding \(v=21/128\) vertex.  The next vertex is larger by approximately \(2.35\times10^{-12}\), and the next noncentral family is larger by approximately \(2.78\times10^{-6}\).
+
+\section{Independent verification and Lean~4}
+The G0 kernel \texttt{trusted\_kernel.py} is a 107-line solver-free rational/interval checker.  It independently reproduces the public baseline \(389715084421/1024033344512\), verifies the constant \(1/2\) construction and the Haugland 51-step construction, and rejects corrupted inputs.  The final analytic replay is longer (551 source lines including data) because it includes the capacity and correction layers.  This is a documented deviation from the original 150-line target; we do not claim that the final analytic certificate is checked by the 107-line G0 kernel alone.
+
+The Lean~4 project \texttt{lean\_proof/} formalizes:
+\begin{itemize}
+\item the zero-extended continuous overlap density and its nonnegativity;
+\item the finite positive-part dual principle;
+\item the exact rational target and all 80 vertex inequalities;
+\item the 20-rectangle cover through 56 elementary boxes.
+\end{itemize}
+The command \texttt{lake build} completes with zero \texttt{sorry} and zero warnings.  The transcendental enclosure generation remains in the independent Python replay checker; the Lean development checks the rational certificate layer and the finite dual/cover algebra.  This scope is stated explicitly to avoid overclaiming the formalization.
+
+\section{Negative results}
+The following directions were rejected or saturated and are recorded in \texttt{failure\_ledger.jsonl}.
+\begin{enumerate}
+\item A coarse interval-box linearization of White's quadratic constraints saturated near \(0.34784\), far below the required range.  Interval bounds destroyed the exact square completion.
+\item An unconstrained row-9 optimization improved the surrogate but failed the certified positive-part lower bound.  Adding the \(U\ge0.9998\) constraint fixed that failure.
+\item A second unconstrained candidate violated the subadditivity correction signs.  The optimizer was then given the exact correction-margin constraints.
+\item Removing the row-9 corrections produced a valid but weaker bound \(0.3805817071\ldots\).
+\item The 12-round persistent search produced no further improvement; local surrogate gains were eroded by exact outward rounding or rejected by analytic sign checks.
+\end{enumerate}
+These failures are part of the result: they delimit which local modifications preserve the proof architecture.
+
+\section{Conclusion}
+The exact rational certificate proves
+\[
+c_E\ge0.38058714047725833\ldots>
+0.38058706508965855\ldots .
+\]
+The strict margin is \(7.53875998114\ldots\times10^{-8}\).  This is a certified lower-bound improvement relative to the specified frontier snapshot.  The exact value of \(c_E\) remains open.
+
+\bibliographystyle{plain}
+\begin{thebibliography}{9}
+\bibitem{White2023}
+E.~P. White, \emph{A new bound for Erd\H{o}s' minimum overlap problem}, Acta Arith. 208 (2023), 235--255.
+\bibitem{Budala2026}
+C. Budala, \emph{Explicit bounds for Erd\H{o}s's minimum-overlap problem}, public exact certificate repository, 2026, \url{https://github.com/CristianBudala/erdos-36-bounds}.
+\bibitem{Haugland2016}
+J.~K. Haugland, \emph{The minimum overlap problem revisited}, arXiv:1609.08000.
+\bibitem{Feng2026b}
+K. Feng, exact upper-bound witness recorded as [Feng2026b] in the Optimization Constants table, \url{https://teorth.github.io/optimizationproblems/constants/1b.html}, December 2026.
+\bibitem{Pinfloyd2026}
+Independent exact replay of [Feng2026b], \url{https://github.com/pinfloyd/erdos-1b-replay}, 6 December 2026.
+\end{thebibliography}
+\end{document}

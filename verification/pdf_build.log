@@ -1,0 +1,238 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsart.cls
+Document Class: amsart 2020/05/29 v2.20.6
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty)
+
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinek
+eys.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.st
+y (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.
+sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.st
+y))) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitl
+estring.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty)
+)) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.st
+y) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.
+sty)))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfile
+check.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniqueco
+unter.sty))) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
+)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdft
+ex.def) (paper.aux)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(paper.out) (paper.out) [1{C:/Users/rain/AppData/Local/MiKTeX/fonts/map/pdftex/
+pdftex.map}{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-e
+c.enc}{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc
+}{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
+{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}{
+C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}]
+Overfull \hbox (57.4962pt too wide) detected at line 71
+[] \OT1/lmr/m/n/10.95 	(\OML/lmm/m/it/10.95 t\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/
+10.95 p[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t\OT1/lmr/m/n/10.95 ) \OML/lmm
+/m/it/10.95 dt \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 H[] \OMS/lmsy/m/n/10.95
+ ^^@ \OML/lmm/m/it/10.95 T \OMS/lmsy/m/n/10.95 ^^@ []\OML/lmm/m/it/10.95 z[] \O
+MS/lmsy/m/n/10.95 ^^@ \OT1/lmr/m/n/10.95 6\OML/lmm/m/it/10.95 Dv[] \OT1/lmr/m/n
+/10.95 + (\OML/lmm/m/it/10.95 E \OT1/lmr/m/n/10.95 + \OML/lmm/m/it/10.95 ^^T\OT
+1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 z \OT1/lmr/m/n/10.95 + \OML/lmm/m/it/10.95
+ ^^Vv \OT1/lmr/m/n/10.95 + [] \OML/lmm/m/it/10.95 R[]\OT1/lmr/m/n/10.95 (\OML/l
+mm/m/it/10.95 u\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 h\OT1/lmr/m/n/10.95 (\OM
+L/lmm/m/it/10.95 u\OT1/lmr/m/n/10.95 ) \OML/lmm/m/it/10.95 du \OT1/lmr/m/n/10.9
+5 + [] \OML/lmm/m/it/10.95 q[] [] ;
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd) [2]
+Overfull \hbox (7.81674pt too wide) in paragraph at lines 127--128
+[]\T1/lmr/m/n/10.95 The fol-low-ing di-rec-tions were re-jected or sat-u-rated
+and are recorded in \T1/lmtt/m/n/10.95 failure_ledger.jsonl\T1/lmr/m/n/10.95 .
+
+
+Overfull \hbox (9.24101pt too wide) in paragraph at lines 129--130
+[]\T1/lmr/m/n/10.95 A coarse interval-box lin-eariza-tion of White's qua-dratic
+ con-straints sat-u-rated near $\OT1/lmr/m/n/10.95 0\OML/lmm/m/it/10.95 :\OT1/l
+mr/m/n/10.95 34784$\T1/lmr/m/n/10.95 ,
+[3] [4] (paper.aux) )
+(see the transcript file for additional information)<C:/Users/rain/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/rain/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmcsc10.pfb><C:/Users/rain/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/rain/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/rain/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/rain/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/rain/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/Users/rain/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/rain/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/rain/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmr9.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fo
+nts/type1/public/lm/lmri9.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/font
+s/type1/public/lm/lmsy10.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/lm/lmsy6.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmsy8.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/lm/lmsy9.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/type1
+/public/lm/lmtt10.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/lm/lmtt9.pfb>
+Output written on paper.pdf (4 pages, 330589 bytes).
+Transcript written on paper.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsart.cls
+Document Class: amsart 2020/05/29 v2.20.6
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty)
+
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinek
+eys.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.st
+y (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.
+sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.st
+y))) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitl
+estring.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty)
+)) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.st
+y) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.
+sty)))
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfile
+check.sty
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniqueco
+unter.sty))) (C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
+)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdft
+ex.def) (paper.aux)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(paper.out) (paper.out) [1{C:/Users/rain/AppData/Local/MiKTeX/fonts/map/pdftex/
+pdftex.map}{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-e
+c.enc}{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc
+}{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
+{C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}{
+C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}]
+Overfull \hbox (57.4962pt too wide) detected at line 71
+[] \OT1/lmr/m/n/10.95 	(\OML/lmm/m/it/10.95 t\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/
+10.95 p[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t\OT1/lmr/m/n/10.95 ) \OML/lmm
+/m/it/10.95 dt \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 H[] \OMS/lmsy/m/n/10.95
+ ^^@ \OML/lmm/m/it/10.95 T \OMS/lmsy/m/n/10.95 ^^@ []\OML/lmm/m/it/10.95 z[] \O
+MS/lmsy/m/n/10.95 ^^@ \OT1/lmr/m/n/10.95 6\OML/lmm/m/it/10.95 Dv[] \OT1/lmr/m/n
+/10.95 + (\OML/lmm/m/it/10.95 E \OT1/lmr/m/n/10.95 + \OML/lmm/m/it/10.95 ^^T\OT
+1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 z \OT1/lmr/m/n/10.95 + \OML/lmm/m/it/10.95
+ ^^Vv \OT1/lmr/m/n/10.95 + [] \OML/lmm/m/it/10.95 R[]\OT1/lmr/m/n/10.95 (\OML/l
+mm/m/it/10.95 u\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 h\OT1/lmr/m/n/10.95 (\OM
+L/lmm/m/it/10.95 u\OT1/lmr/m/n/10.95 ) \OML/lmm/m/it/10.95 du \OT1/lmr/m/n/10.9
+5 + [] \OML/lmm/m/it/10.95 q[] [] ;
+(C:\Users\rain\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd) [2]
+Overfull \hbox (7.81674pt too wide) in paragraph at lines 127--128
+[]\T1/lmr/m/n/10.95 The fol-low-ing di-rec-tions were re-jected or sat-u-rated
+and are recorded in \T1/lmtt/m/n/10.95 failure_ledger.jsonl\T1/lmr/m/n/10.95 .
+
+
+Overfull \hbox (9.24101pt too wide) in paragraph at lines 129--130
+[]\T1/lmr/m/n/10.95 A coarse interval-box lin-eariza-tion of White's qua-dratic
+ con-straints sat-u-rated near $\OT1/lmr/m/n/10.95 0\OML/lmm/m/it/10.95 :\OT1/l
+mr/m/n/10.95 34784$\T1/lmr/m/n/10.95 ,
+[3] [4] (paper.aux) )
+(see the transcript file for additional information)<C:/Users/rain/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/rain/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmcsc10.pfb><C:/Users/rain/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/rain/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/rain/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/rain/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/rain/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/Users/rain/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/rain/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/rain/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmr9.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fo
+nts/type1/public/lm/lmri9.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/font
+s/type1/public/lm/lmsy10.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/lm/lmsy6.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmsy8.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/lm/lmsy9.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/type1
+/public/lm/lmtt10.pfb><C:/Users/rain/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/lm/lmtt9.pfb>
+Output written on paper.pdf (4 pages, 330589 bytes).
+Transcript written on paper.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

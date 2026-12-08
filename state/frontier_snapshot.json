@@ -1,0 +1,23 @@
+{
+  "frozen_snapshot": {
+    "date": "2026-09-14",
+    "target": "0.38056070",
+    "source": "user instruction"
+  },
+  "audited_public_artifacts": [
+    {
+      "value": "0.38056874466985013",
+      "kind": "exact baseline reproduced by this project",
+      "url": "https://github.com/CristianBudala/erdos-36-bounds",
+      "novel": false
+    },
+    {
+      "value": "0.38058706508965855",
+      "kind": "later public stated lower bound",
+      "url": "https://github.com/CristianBudala/erdos-36-bounds",
+      "novel": false,
+      "audit_status": "located-not-reproduced-in-G0"
+    }
+  ],
+  "novelty_rule": "no public-frontier claim unless the certified value exceeds every audited public artifact"
+}

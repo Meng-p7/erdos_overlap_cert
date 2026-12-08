@@ -1,0 +1,131 @@
+{
+  "best_exact": "761181181237621125484519130009907756442641/2000018130626000000000000000000000000000000",
+  "best_candidate": "state/best_candidate.json",
+  "best_data": "certificates/best_l60.dat",
+  "iteration": 12,
+  "stagnation": {
+    "0": 1
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "strategy": 0,
+      "seed": 20261210,
+      "started": 1796723489.3925688,
+      "exact": "542654795680576358924678997250459202969709224048616449/1428119239937536465154400000000000000000000000000000000",
+      "decimal": 0.3799786323894853,
+      "improved": false,
+      "optimizer_s": 32.168904066085815,
+      "verifier_s": 56.6938853263855,
+      "finished": 1796723578.4250467
+    },
+    {
+      "iteration": 1,
+      "strategy": 1,
+      "seed": 20261212,
+      "started": 1796723612.6061606,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796723671.8367124
+    },
+    {
+      "iteration": 2,
+      "strategy": 2,
+      "seed": 20261213,
+      "started": 1796723671.8408196,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796723725.4162996
+    },
+    {
+      "iteration": 3,
+      "strategy": 0,
+      "seed": 20261214,
+      "started": 1796723725.4206283,
+      "exact": "219137759738909687171641574187948899931986064191222283/576669200779722577334900000000000000000000000000000000",
+      "decimal": 0.3800060059434602,
+      "improved": false,
+      "optimizer_s": 30.636401414871216,
+      "verifier_s": 59.540698289871216,
+      "finished": 1796723815.7498717
+    },
+    {
+      "iteration": 4,
+      "strategy": 1,
+      "seed": 20261215,
+      "started": 1796723815.7543826,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796723877.5822105
+    },
+    {
+      "iteration": 5,
+      "strategy": 2,
+      "seed": 20261216,
+      "started": 1796723877.5855823,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796723953.9720266
+    },
+    {
+      "iteration": 6,
+      "strategy": 0,
+      "seed": 20261217,
+      "started": 1796723953.9769924,
+      "exact": "59377012907912754815478579370858539650502942101281739/156208066823239874156085937500000000000000000000000000",
+      "decimal": 0.38011489493114275,
+      "improved": false,
+      "optimizer_s": 43.930413484573364,
+      "verifier_s": 77.10202527046204,
+      "finished": 1796724075.2006629
+    },
+    {
+      "iteration": 7,
+      "strategy": 1,
+      "seed": 20261218,
+      "started": 1796724075.2049224,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796724139.003726
+    },
+    {
+      "iteration": 8,
+      "strategy": 2,
+      "seed": 20261219,
+      "started": 1796724139.0101538,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796724199.9212646
+    },
+    {
+      "iteration": 9,
+      "strategy": 0,
+      "seed": 20261220,
+      "started": 1796724199.9267857,
+      "exact": "6387812267121707472292251474126844100531259002469697/16810694135453457491120000000000000000000000000000000",
+      "decimal": 0.3799850390264328,
+      "improved": false,
+      "optimizer_s": 41.141820192337036,
+      "verifier_s": 67.3187165260315,
+      "finished": 1796724308.6033812
+    },
+    {
+      "iteration": 10,
+      "strategy": 1,
+      "seed": 20261221,
+      "started": 1796724308.609293,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796724380.1295614
+    },
+    {
+      "iteration": 11,
+      "strategy": 2,
+      "seed": 20261222,
+      "started": 1796724380.1335816,
+      "error": "RuntimeError('exact verifier rejected candidate')",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\rain\\Desktop\\erdos_overlap_cert\\overnight_runner.py\", line 33, in <module>\n    if p.returncode!=0: raise RuntimeError('exact verifier rejected candidate')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: exact verifier rejected candidate\n",
+      "finished": 1796724446.6428342
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+name = "erdos_overlap_proof"
+version = "0.1.0"
+keywords = ["mathematics", "certificate", "interval arithmetic"]
+defaultTargets = ["ErdosOverlapProof"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 4
+
+[[require]]
+name = "mathlib"
+path = "../../erdos_straus_lean/.lake/packages/mathlib"
+
+[[lean_lib]]
+name = "ErdosOverlapProof"

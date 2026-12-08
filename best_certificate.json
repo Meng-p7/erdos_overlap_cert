@@ -1,0 +1,17 @@
+{
+  "certificate_id": "l61-row9-certified-improvement",
+  "format": "l60-exact-rational-v1",
+  "data_file": "certificates/best_l60.dat",
+  "data_sha256": "fc20036f6c14f04098696c49051864ed7aee25393758b676e7c2a5e082e8101a",
+  "exact_lower": "761181181237621125484519130009907756442641/2000018130626000000000000000000000000000000",
+  "decimal_lower": "0.38058714047725833",
+  "target": "0.38058706508965855",
+  "margin": "0.00000007538759978",
+  "verifier": "tools/verify_l60_candidate.py",
+  "verdict": "PASS",
+  "novel": true,
+  "provenance": "local row-9 dual optimization; exact rational replay",
+  "margin_exact": "150776566447228881377709907756442641/2000018130626000000000000000000000000000000",
+  "margin_decimal": "7.538759981142583e-08",
+  "verifier_sha256": "aece3572eb44243babf54ddbf3143fc1efad757cff786bba2a8f33411e7a523d"
+}

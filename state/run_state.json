@@ -1,0 +1,22 @@
+{
+  "plan_id": "plan-5",
+  "current_phase": "complete",
+  "status": "passed",
+  "target": "0.38058706508965855",
+  "best_exact": "761181181237621125484519130009907756442641/2000018130626000000000000000000000000000000",
+  "best_decimal": "0.38058714047725833",
+  "strict_margin": "7.538759981142583e-08",
+  "final_certificate": "final_certificate.json",
+  "final_replay": "verification/final_pass.log",
+  "lean_build": "verification/lean_build.log",
+  "paper": "paper.tex",
+  "paper_pdf_compiled": true,
+  "overnight_iterations": 12,
+  "further_improvement": false,
+  "novel": true,
+  "deviations": [
+    "final analytic replay exceeds 107-line G0 kernel",
+    "Lean checks rational layer; analytic enclosures replayed in Python"
+  ],
+  "latest_public_upper_bound": "0.380855629031502489"
+}

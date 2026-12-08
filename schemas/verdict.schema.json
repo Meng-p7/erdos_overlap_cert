@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verdict",
+  "type": "object",
+  "required": ["status", "exact_lower", "kernel_sha256", "input_sha256", "elapsed_s"],
+  "properties": {
+    "status": {"enum": ["PASS", "REJECT"]},
+    "exact_lower": {"type": ["string", "null"]},
+    "kernel_sha256": {"type": "string"},
+    "input_sha256": {"type": "string"},
+    "elapsed_s": {"type": "number"},
+    "reason": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

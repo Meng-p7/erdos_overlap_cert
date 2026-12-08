@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "phase": "G0",
+  "exact_lower": "389715084421/1024033344512",
+  "decimal_lower": "0.38056874466985013",
+  "constant_half_sup": "1/2",
+  "haugland_51_sup": "64757565083624785688821235069923/170000000000000000000000000000000",
+  "haugland_51_sup_decimal": "0.38092685343308696",
+  "negative_bad_mass": "REJECTED",
+  "negative_tampered_certificate": "REJECTED",
+  "kernel_lines": 107,
+  "kernel_sha256": "35d9b78eb7e4c39fa7b3100c47677ba50d62d5bdbe78d2247cdae2f040c57921",
+  "baseline_sha256": "9e144a601680d8509a6914f37fbdfffa78818d35e1c0d7e5c550dc7a1e89564d",
+  "self_test_log_sha256": "6532c25aca29e73a3b2c4ab7eb35fb5de9e420b95e28ba7b2342047e1708ce52",
+  "novel": false
+}

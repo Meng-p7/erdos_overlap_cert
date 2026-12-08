@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FailureRecord",
+  "type": "object",
+  "required": ["timestamp", "stage", "direction", "claim", "status", "counterexample", "root_cause", "next_action"],
+  "properties": {
+    "timestamp": {"type": "string"},
+    "stage": {"type": "string"},
+    "direction": {"type": "string"},
+    "claim": {"type": "string"},
+    "status": {"enum": ["refuted", "saturated", "at-risk", "blocked"]},
+    "counterexample": {"type": "string"},
+    "root_cause": {"type": "string"},
+    "next_action": {"type": "string"}
+  },
+  "additionalProperties": false
+}

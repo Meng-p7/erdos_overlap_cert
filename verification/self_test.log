@@ -1,0 +1,17 @@
+== trusted kernel bidirectional self-test ==
+kernel_lines 107
+kernel_sha256 35d9b78eb7e4c39fa7b3100c47677ba50d62d5bdbe78d2247cdae2f040c57921
+baseline_sha256 9e144a601680d8509a6914f37fbdfffa78818d35e1c0d7e5c550dc7a1e89564d
+baseline_exact 389715084421/1024033344512
+baseline_float 0.38056874466985013
+baseline_seconds 27.214
+constant_half_exact 1/2
+constant_half_float 0.5
+constant_half_seconds 0.125
+haugland_51_exact_exact 64757565083624785688821235069923/170000000000000000000000000000000
+haugland_51_exact_float 0.38092685343308696
+haugland_51_exact_seconds 0.142
+direction_checks PASS constant_half PASS haugland_51_exact PASS
+negative_bad_mass REJECTED 1
+negative_tampered_certificate REJECTED 1
+ALL_SELF_TESTS_PASS True

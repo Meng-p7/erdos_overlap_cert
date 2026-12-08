@@ -1,0 +1,10 @@
+{
+  "name": "constant 1/2",
+  "domain": [
+    0,
+    2
+  ],
+  "values": [
+    "1/2"
+  ]
+}

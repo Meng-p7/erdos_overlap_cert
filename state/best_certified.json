@@ -1,0 +1,12 @@
+{
+  "certificate_id": "public-l60-baseline",
+  "certificate_path": "certificates/l60_baseline.dat",
+  "certificate_sha256": "9e144a601680d8509a6914f37fbdfffa78818d35e1c0d7e5c550dc7a1e89564d",
+  "exact_lower": "389715084421/1024033344512",
+  "decimal_lower": "0.38056874466985013",
+  "verifier": "trusted_kernel.py",
+  "verifier_sha256": "35d9b78eb7e4c39fa7b3100c47677ba50d62d5bdbe78d2247cdae2f040c57921",
+  "verdict": "PASS",
+  "provenance": "public L60 exact certificate; independently replayed, not a new discovery",
+  "novel": false
+}
