@@ -1,0 +1,4 @@
+COEFF_SELF_TEST True
+ITER 0 status optimal margin 0.0010899123947443567 cuts 0 solve_s 1.5041594505310059
+WORST_EIG -3.3346026997568805e+20 ADDED 24
+ITER 1 status infeasible margin -inf cuts 24 solve_s 1.9976394176483154

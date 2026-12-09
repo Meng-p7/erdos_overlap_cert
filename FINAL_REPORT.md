@@ -34,6 +34,7 @@ Logs:
 - `verification/lean_build_samar.log`
 - `verification/samar_axiom_audit.log`
 - `verification/samar_reproduction.log`
+- Follow-up restoration: `verification/samar_scalar_restored.log`, `verification/lean_build_restored.log`, and `verification/lean_axiom_audit_restored.log`.
 
 ## Paper and repository
 
@@ -48,3 +49,9 @@ Logs:
 ## Latest public upper bound
 
 The 2026-12-08 audit records the best public upper bound as `0.380855629031502489`, independently replayed by pinfloyd. The new lower bound does not close that gap.
+
+## Follow-up: attempted \(10^{-7}\) improvement
+
+A further autonomous attempt tried to raise the bound by more than \(10^{-7}\). It optimized Leaf0's scalar parameters, all affine `mu/lam/nu/t` chunks, orbit-group scales, and alternative Gershgorin metadata. Scalar-only candidates near `0.3806715` were rejected because exact PSD checks failed; eigenvalue-cutting-point LPs were infeasible at the next global bottleneck, Leaf1's ceiling `0.3806372020621411`.
+
+No candidate from this attempt is certified. The original Leaf0 data and target were restored. The failure is recorded in `failure_ledger.jsonl` and detailed in `verification/leaf0_improvement_failure_report.md`. A future advance requires new valid cut orbits, a larger-\(n\) leaf, or a stronger relaxation.

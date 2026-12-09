@@ -3,7 +3,7 @@
 from pathlib import Path
 from fractions import Fraction as F
 import re,json,sys
-ROOT=Path(sys.argv[1] if len(sys.argv)>1 else r'C:\Users\rain\AppData\Local\Temp\erdos36-lower-bound-lean4\Erdos36LowerBound\Certs')
+ROOT=Path(sys.argv[1] if len(sys.argv)>1 else Path(__file__).resolve().parent.parent/'samar_lean/Erdos36LowerBound/Certs')
 
 def parse_list(text,name):
     m=re.search(rf'def {re.escape(name)}\s*:\s*List (?:Int|Nat)\s*:=?\s*\[(.*?)\]',text,re.S)

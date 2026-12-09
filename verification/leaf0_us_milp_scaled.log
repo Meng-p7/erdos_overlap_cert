@@ -1,0 +1,1 @@
+ITER 0 rows 10 success False msg The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None) solve_s 0.0368807315826416

@@ -1,0 +1,3 @@
+COEFF_SELF_TEST True
+STATUS optimal_inaccurate margin 0.0001227128778197584 solve_s 132.322345495224 total_s 206.0574381351471
+WROTE state/leaf0_full_param_candidate.json
